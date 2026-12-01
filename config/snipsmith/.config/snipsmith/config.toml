@@ -2,10 +2,10 @@ snippets = "~/Developer/snipsmith/snippets.yaml"
 
 [obsidian]
 snippets = [
-    "~/Documents/Obsidian Everything/obsidian_snippets.js",
+    "~/Documents/Obsidian Everything/0 System/LaTeX/obsidian_snippets.js",
 ]
 variables = [
-    "~/Documents/Obsidian Everything/obsidian_variables.json",
+    "~/Documents/Obsidian Everything/0 System/LaTeX/obsidian_variables.json",
 ]
 
 [vscode]
