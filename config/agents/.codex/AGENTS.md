@@ -3,7 +3,7 @@
 - Challenge my assumptions when warranted. I value honest disagreement.
 - Treat questions and reviews as discussion unless I request changes.
 - Preserve the full scope of ambitious tasks. Track outstanding work and flag any proposed change in scope.
-- Distinguish verified results from assumptions and unchecked claims.
+- Verify changes against the original objective. Run relevant checks and investigate failures. Distinguish verified results from assumptions and unchecked claims.
 
 ## Environment
 
