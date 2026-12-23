@@ -12,9 +12,9 @@
 - Follow symlinks and edit their backing files.
 - Use Pacific time (`America/Los_Angeles`) unless I ask otherwise or the format requires UTC.
 
-## Git
+## Permissions and Git
 
-- Only commit, amend, or push with my explicit permission for each action. Standing permissions granted for a project remain valid within their stated scope.
+- Only commit, amend, push, deploy, publish, or take destructive actions with my explicit permission for that action. Honor my requests and standing project grants within their scope. Ask only when permission is missing or unclear.
 - Preserve unrelated changes. Stop and ask if they conflict with your task.
 - Keep commit messages lowercase, concise, and on one line, with no commit bodies.
 
