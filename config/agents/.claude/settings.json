@@ -4,21 +4,10 @@
   },
   "attribution": false,
   "permissions": {
-    "defaultMode": "auto",
     "allow": [
       "WebSearch"
-    ]
-  },
-  "autoMode": {
-    "classifyAllShell": true,
-    "soft_deny": [
-      "$defaults",
-      "Block commits, amendments and pushes unless the user authorized that specific action for the target repository and branch. A user-granted standing permission applies only within its stated scope. Permission for one action does not imply the others.",
-      "Block deployments, publishing, destructive changes to existing work or data, and changes to live infrastructure without explicit user authorization covering the action and target. Honor scoped standing grants from the user."
-    ]
-  },
-  "sandbox": {
-    "enabled": false
+    ],
+    "defaultMode": "auto"
   },
   "model": "opus[1m]",
   "enabledPlugins": {
@@ -57,6 +46,9 @@
       }
     }
   },
+  "sandbox": {
+    "enabled": false
+  },
   "effortLevel": "high",
   "modelSettings": {
     "claude-opus-5": {
@@ -65,5 +57,14 @@
   },
   "tui": "fullscreen",
   "theme": "dark",
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Block commits, amendments and pushes unless the user authorized that specific action for the target repository and branch. A user-granted standing permission applies only within its stated scope. Permission for one action does not imply the others.",
+      "Block deployments, publishing, destructive changes to existing work or data, and changes to live infrastructure without explicit user authorization covering the action and target. Honor scoped standing grants from the user."
+    ],
+    "classifyAllShell": true
+  },
+  "switchModelsOnFlag": true
 }
